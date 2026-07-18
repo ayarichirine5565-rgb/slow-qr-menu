@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>SLOW — Menu</title>
+<meta name="description" content="Menu digital SLOW Café">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Nunito+Sans:wght@400;500;600;700&family=Caveat:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Loader -->
+<div id="loader">
+  <div class="loader-mark">
+    <svg class="hourglass" viewBox="0 0 100 120" aria-hidden="true">
+        <polyline points="8,8 92,8 50,60 8,8" fill="none" stroke="currentColor" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+        <polygon points="50,62 92,112 8,112" fill="currentColor"/>
+        <line x1="8" y1="6" x2="92" y2="114" stroke="currentColor" stroke-width="5" stroke-linecap="round"/>
+      </svg>
+    <span>SLOW</span>
+  </div>
+</div>
+
+<!-- Top bar / brand strip -->
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="brand">
+      <svg class="hourglass small" viewBox="0 0 100 120" aria-hidden="true">
+        <polyline points="8,8 92,8 50,60 8,8" fill="none" stroke="currentColor" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+        <polygon points="50,62 92,112 8,112" fill="currentColor"/>
+        <line x1="8" y1="6" x2="92" y2="114" stroke="currentColor" stroke-width="7" stroke-linecap="round"/>
+      </svg>
+      <span>SLOW</span>
+    </div>
+    <button id="navToggle" class="nav-toggle" aria-label="Ouvrir le menu des catégories" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- Category quick nav -->
+<nav id="catNav" class="cat-nav">
+  <div class="cat-nav-scroll">
+    <a href="#nos-cafes" class="cat-link active">Cafés</a>
+    <a href="#nos-thes" class="cat-link">Thés</a>
+    <a href="#iced-tea" class="cat-link">Iced Tea</a>
+    <a href="#macchiato" class="cat-link">Macchiato</a>
+    <a href="#cold-coffee" class="cat-link">Cold Coffee</a>
+    <a href="#frappuccino" class="cat-link">Frappuccino</a>
+    <a href="#boisson-chaud" class="cat-link">Boisson Chaud</a>
+    <a href="#milkshake" class="cat-link">Milkshake</a>
+    <a href="#les-mojitos" class="cat-link">Mojitos</a>
+    <a href="#jus-frais" class="cat-link">Jus Frais</a>
+    <a href="#boissons-fraiches" class="cat-link">Boissons Fraîches</a>
+    <a href="#crepes-sucre" class="cat-link">Crêpes / Gauffres</a>
+    <a href="#patisseries" class="cat-link">Pâtisseries</a>
+    <a href="#chichas" class="cat-link">Chichas</a>
+    <a href="#omelettes" class="cat-link">Omelettes</a>
+    <a href="#paninis" class="cat-link">Paninis</a>
+    <a href="#croques" class="cat-link">Croques Monsieur</a>
+    <a href="#crepes-sales" class="cat-link">Crêpes Salées</a>
+    <a href="#sandwich" class="cat-link">Sandwich</a>
+    <a href="#libanais" class="cat-link">Libanais</a>
+  </div>
+</nav>
+
+<main>
+
+  <!-- ===================== MENU DRINKS ===================== -->
+  <section class="menu-page" data-section-title="MENU DRINKS">
+    <aside class="side-rail reveal">
+      <h1 class="rail-title">MENU DRINKS</h1>
+      <div class="rail-logo">
+        <svg class="hourglass" viewBox="0 0 100 120" aria-hidden="true">
+        <polyline points="8,8 92,8 50,60 8,8" fill="none" stroke="currentColor" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+        <polygon points="50,62 92,112 8,112" fill="currentColor"/>
+        <line x1="8" y1="6" x2="92" y2="114" stroke="currentColor" stroke-width="5" stroke-linecap="round"/>
+      </svg>
+        <span>SLOW</span>
+      </div>
+    </aside>
+
+    <div class="content">
+
+      <div class="category reveal" id="nos-cafes">
+        <h2>Nos Cafés</h2>
+        <ul class="items">
+          <li><span class="name">Express</span><span class="dots"></span><span class="price">3,5</span></li>
+          <li><span class="name">Americain</span><span class="dots"></span><span class="price">3,8</span></li>
+          <li><span class="name">Capucin</span><span class="dots"></span><span class="price">4</span></li>
+          <li><span class="name">Macchiata</span><span class="dots"></span><span class="price">4</span></li>
+          <li><span class="name">Café Créme</span><span class="dots"></span><span class="price">4,5</span></li>
+          <li><span class="name">Nescafé</span><span class="dots"></span><span class="price">6</span></li>
+          <li><span class="name">Cappucino</span><span class="dots"></span><span class="price">6</span></li>
+          <li><span class="name">Café Turc</span><span class="dots"></span><span class="price">6</span></li>
+        </ul>
+      </div>
+
+      <div class="category reveal" id="supplements-1">
+        <h2>Supplements</h2>
+        <ul class="items">
+          <li><span class="name">Nestlé</span><span class="dots"></span><span class="price">3</span></li>
+          <li><span class="name">Arome</span><span class="dots"></span><span class="price">3</span></li>
+          <li><span class="name">Amande</span><span class="dots"></span><span class="price">3,5</span></li>
+        </ul>
+      </div>
+
+      <div class="category reveal" id="nos-thes">
+        <h2>Nos Thés</h2>
+        <ul class="items">
+          <li><span class="name">Tunisien</span><span class="dots"></span><span class="price">3</span></li>
+          <li><span class="name">Infusion <small>(Verveine, Vert, Camomille, Noir, Fruits Rouges)</small></span><span class="dots"></span><span class="price">4</span></li>
+        </ul>
+      </div>
+
+      <div class="category reveal" id="iced-tea">
+        <h2>Iced Tea</h2>
+        <ul class="items">
+          <li><span class="name">Peche / Framboise</span><span class="dots"></span><span class="price">10</span></li>
+          <li><span class="name">Framboise / Myrtille</span><span class="dots"></span><span class="price">10</span></li>
+          <li><span class="name">Slow Exotique</span><span class="dots"></span><span class="price">12</span></li>
+        </ul>
+      </div>
+
+      <div class="category reveal" id="macchiato">
+        <h2>Macchiato</h2>
+        <ul class="items">
+          <li><span class="name">Caramel</span><span class="dots"></span><span class="price">8</span></li>
+          <li><span class="name">Noisette</span><span class="dots"></span><span class="price">8</span></li>
+          <li><span class="name">Nutella</span><span class="dots"></span><span class="price">9</span></li>
+          <li><span class="name">Oreo, Speculoos</span><span class="dots"></span><span class="price">9</span></li>
+        </ul>
+      </div>
+
+      <div class="category reveal" id="cold-coffee">
+        <h2>Cold Coffee</h2>
+        <ul class="items">
+          <li><span class="name">Ice Vanilla Latte</span><span class="dots"></span><span class="price">10</span></li>
+          <li><span class="name">Ice Pistachio Latte</span><span class="dots"></span><span class="price">12</span></li>
+          <li><span class="name">Ice Nutella Latte</span><span class="dots"></span><span class="price">11</span></li>
+          <li><span class="name">Ice Toffee Nut</span><span class="dots"></span><span class="price">11</span></li>
+          <li><span class="name">Ice Oreo Latte</span><span class="dots"></span><span class="price">11</span></li>
+        </ul>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===================== MORE DRINKS ===================== -->
+  <section class="menu-page" data-section-title="MORE DRINKS">
+    <aside class="side-rail reveal">
+      <h1 class="rail-title">…MORE DRINKS</h1>
+      <div class="rail-logo">
+        <svg class="hourglass" viewBox="0 0 100 120" aria-hidden="true">
+        <polyline points="8,8 92,8 50,60 8,8" fill="none" stroke="currentColor" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+        <polygon points="50,62 92,112 8,112" fill="currentColor"/>
+        <line x1="8" y1="6" x2="92" y2="114" stroke="currentColor" stroke-width="5" stroke-linecap="round"/>
+      </svg>
+        <span>SLOW</span>
+      </div>
+    </aside>
+
+    <div class="content">
+
+      <div class="category reveal" id="frappuccino">
+        <h2>Frappuccino</h2>
+        <ul class="items">
+          <li><span class="name">Caramel</span><span class="dots"></span><span class="price">10</span></li>
+          <li><span class="name">Noisette</span><span class="dots"></span><span class="price">10</span></li>
+          <li><span class="name">Nutella</span><span class="dots"></span><span class="price">10</span></li>
+          <li><span class="name">Oreo, Speculoos</span><span class="dots"></span><span class="price">10</span></li>
+        </ul>
+      </div>
+
+      <div class="category reveal" id="boisson-chaud">
+        <h2>Boisson Chaud</h2>
+        <ul class="items">
+          <li><span class="name">Chocolat Chaud</span><span class="dots"></span><span class="price">6</span></li>
+          <li><span class="name">Chocolat Caramel</span><span class="dots"></span><span class="price">9</span></li>
+          <li><span class="name">Chocolat au Lait</span><span class="dots"></span><span class="price">3,5</span></li>
+        </ul>
+      </div>
+
+      <div class="category reveal" id="milkshake">
+        <h2>Milkshake</h2>
+        <ul class="items">
+          <li><span class="name">Fraise, Chocolat</span><span class="dots"></span><span class="price">8</span></li>
+          <li><span class="name">Vanille</span><span class="dots"></span><span class="price">8</span></li>
+          <li><span class="name">Nutella</span><span class="dots"></span><span class="price">10</span></li>
+          <li><span class="name">Pistachio</span><span class="dots"></span><span class="price">10</span></li>
+        </ul>
+      </div>
+
+      <div class="category reveal" id="les-mojitos">
+        <h2>Les Mojitos</h2>
+        <ul class="items">
+          <li><span class="name">Virgin</span><span class="dots"></span><span class="price">9</span></li>
+          <li><span class="name">Red</span><span class="dots"></span><span class="price">10</span></li>
+          <li><span class="name">Blue</span><span class="dots"></span><span class="price">10</span></li>
+          <li><span class="name">Fruits de La Passion</span><span class="dots"></span><span class="price">9</span></li>
+          <li><span class="name">Mangue Orientale</span><span class="dots"></span><span class="price">10</span></li>
+          <li><span class="name">Energetic</span><span class="dots"></span><span class="price">17</span></li>
+        </ul>
+      </div>
+
+      <div class="category reveal" id="jus-frais">
+        <h2>Jus Frais</h2>
+        <ul class="items">
+          <li><span class="name">Orange</span><span class="dots"></span><span class="price">7</span></li>
+          <li><span class="name">Citronnade</span><span class="dots"></span><span class="price">7</span></li>
+          <li><span class="name">Fraise</span><span class="dots"></span><span class="price">8</span></li>
+          <li><span class="name">Banane</span><span class="dots"></span><span class="price">11</span></li>
+          <li><span class="name">Fraise Banane</span><span class="dots"></span><span class="price">12</span></li>
+          <li><span class="name">Cocktail Saison</span><span class="dots"></span><span class="price">15</span></li>
+          <li><span class="name">Pasteque</span><span class="dots"></span><span class="price">10</span></li>
+        </ul>
+      </div>
+
+      <div class="category reveal" id="boissons-fraiches">
+        <h2>Boissons Fraiches</h2>
+        <ul class="items">
+          <li><span class="name">0,5L Eau</span><span class="dots"></span><span class="price">2</span></li>
+          <li><span class="name">1L Eau</span><span class="dots"></span><span class="price">2,5</span></li>
+          <li><span class="name">Soda</span><span class="dots"></span><span class="price">4</span></li>
+          <li><span class="name">RedBull</span><span class="dots"></span><span class="price">8</span></li>
+          <li><span class="name">Garci 0,5L</span><span class="dots"></span><span class="price">2</span></li>
+          <li><span class="name">Garci 1L</span><span class="dots"></span><span class="price">2,5</span></li>
+        </ul>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===================== MENU SUCRÉ / CHICHAS ===================== -->
+  <section class="menu-page" data-section-title="MENU SUCRÉ">
+    <aside class="side-rail reveal">
+      <h1 class="rail-title">MENU SUCRÉ</h1>
+      <div class="rail-logo">
+        <svg class="hourglass" viewBox="0 0 100 120" aria-hidden="true">
+        <polyline points="8,8 92,8 50,60 8,8" fill="none" stroke="currentColor" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+        <polygon points="50,62 92,112 8,112" fill="currentColor"/>
+        <line x1="8" y1="6" x2="92" y2="114" stroke="currentColor" stroke-width="5" stroke-linecap="round"/>
+      </svg>
+        <span>SLOW</span>
+      </div>
+    </aside>
+
+    <div class="content">
+
+      <div class="category reveal" id="crepes-sucre">
+        <h2>Nos Crepes / Gauffres</h2>
+        <ul class="items">
+          <li><span class="name">Nutella</span><span class="dots"></span><span class="price">11</span></li>
+          <li><span class="name">Nutella Banane</span><span class="dots"></span><span class="price">15</span></li>
+          <li><span class="name">Nutella Caramel</span><span class="dots"></span><span class="price">13</span></li>
+        </ul>
+      </div>
+
+      <div class="category reveal" id="patisseries">
+        <h2>Les Patisseries</h2>
+        <ul class="items">
+          <li><span class="name">Croissant aux Amandes</span><span class="dots"></span><span class="price">3</span></li>
+          <li><span class="name">Croissant</span><span class="dots"></span><span class="price">2.5</span></li>
+          <li><span class="name">Cake</span><span class="dots"></span><span class="price">3</span></li>
+          <li><span class="name">Cake au Chocolat</span><span class="dots"></span><span class="price">4,5</span></li>
+        </ul>
+      </div>
+
+      <div class="category reveal chichas-block" id="chichas">
+        <h2 class="accent-title">Menu Chichas</h2>
+        <ul class="items">
+          <li><span class="name">Fekher</span><span class="dots"></span><span class="price">11</span></li>
+          <li><span class="name">Adalya <small>(Love, Hawai, Cheikh Money)</small></span><span class="dots"></span><span class="price">12</span></li>
+          <li><span class="name">Glaçon</span><span class="dots"></span><span class="price">15</span></li>
+        </ul>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===================== MENU SALÉ ===================== -->
+  <section class="menu-page" data-section-title="MENU SALÉ">
+    <aside class="side-rail reveal">
+      <h1 class="rail-title">MENU SALÉ</h1>
+      <div class="rail-logo">
+        <svg class="hourglass" viewBox="0 0 100 120" aria-hidden="true">
+        <polyline points="8,8 92,8 50,60 8,8" fill="none" stroke="currentColor" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+        <polygon points="50,62 92,112 8,112" fill="currentColor"/>
+        <line x1="8" y1="6" x2="92" y2="114" stroke="currentColor" stroke-width="5" stroke-linecap="round"/>
+      </svg>
+        <span>SLOW</span>
+      </div>
+    </aside>
+
+    <div class="content">
+
+      <div class="category reveal" id="omelettes">
+        <h2>Les Omelettes</h2>
+        <ul class="items">
+          <li><span class="name">Nature</span><span class="dots"></span><span class="price">8</span></li>
+          <li><span class="name">Jambon</span><span class="dots"></span><span class="price">10</span></li>
+          <li><span class="name">Thon</span><span class="dots"></span><span class="price">10</span></li>
+        </ul>
+      </div>
+
+      <div class="category reveal" id="paninis">
+        <h2>Nos Paninis</h2>
+        <ul class="items">
+          <li><span class="name">Jambon</span><span class="dots"></span><span class="price">10</span></li>
+          <li><span class="name">Thon</span><span class="dots"></span><span class="price">10</span></li>
+        </ul>
+      </div>
+
+      <div class="category reveal" id="croques">
+        <h2>Nos Croques Monsieur</h2>
+        <ul class="items">
+          <li><span class="name">Jambon</span><span class="dots"></span><span class="price">10</span></li>
+          <li><span class="name">Thon</span><span class="dots"></span><span class="price">10</span></li>
+        </ul>
+      </div>
+
+      <div class="category reveal" id="crepes-sales">
+        <h2>Crepes Salés</h2>
+        <ul class="items">
+          <li><span class="name">Tunisienne <small>(Thon, Mozzarella, Oeuf)</small></span><span class="dots"></span><span class="price">12</span></li>
+          <li><span class="name">Jambon <small>(Jambon, Mozzarella, Mayonnaise)</small></span><span class="dots"></span><span class="price">12</span></li>
+          <li><span class="name">Végétarienne <small>(Mozzarella, Ognion, Piment, Laitue, Tomate)</small></span><span class="dots"></span><span class="price">10</span></li>
+          <li><span class="name">Escalope <small>(Mozzarella, Sauce César, Escalpe)</small></span><span class="dots"></span><span class="price">16</span></li>
+        </ul>
+      </div>
+
+      <div class="salé-grid">
+        <div class="category reveal" id="sandwich">
+          <h2>Sandwich</h2>
+          <ul class="items">
+            <li><span class="name">Escalope</span><span class="dots"></span><span class="price">10</span></li>
+            <li><span class="name">Jambon</span><span class="dots"></span><span class="price">9</span></li>
+            <li><span class="name">Salami Bœuf</span><span class="dots"></span><span class="price">9</span></li>
+            <li><span class="name">Thon</span><span class="dots"></span><span class="price">10</span></li>
+            <li><span class="name">Emincé de Bœuf</span><span class="dots"></span><span class="price">13</span></li>
+          </ul>
+        </div>
+
+        <div class="category reveal" id="supplements-2">
+          <h2>Supplements</h2>
+          <ul class="items">
+            <li><span class="name">Fromage Gouda</span><span class="dots"></span><span class="price">3</span></li>
+            <li><span class="name">Fromage Gruyére</span><span class="dots"></span><span class="price">3</span></li>
+            <li><span class="name">Nuggets et Frite</span><span class="dots"></span><span class="price">8</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="category reveal" id="libanais">
+        <h2>Libanais</h2>
+        <ul class="items">
+          <li><span class="name">Escalope</span><span class="dots"></span><span class="price">15</span></li>
+          <li><span class="name">Jambon</span><span class="dots"></span><span class="price">13</span></li>
+          <li><span class="name">Thon</span><span class="dots"></span><span class="price">13</span></li>
+        </ul>
+      </div>
+
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer reveal">
+  <svg class="hourglass small" viewBox="0 0 100 120" aria-hidden="true">
+        <polyline points="8,8 92,8 50,60 8,8" fill="none" stroke="currentColor" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+        <polygon points="50,62 92,112 8,112" fill="currentColor"/>
+        <line x1="8" y1="6" x2="92" y2="114" stroke="currentColor" stroke-width="7" stroke-linecap="round"/>
+      </svg>
+  <span>SLOW</span>
+  <button id="backToTop" aria-label="Retour en haut">↑ Haut de page</button>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
